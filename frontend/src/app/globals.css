@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+:root {
+  --meadow-matcha: #94B963;
+  --oatmeal-outer: #EAE3D5;
+  --oatmeal-cream: #F6F3EB;
+  --warm-ivory: #FAF8F5;
+  --crisp-ivory: #FBF9F4;
+  --forest-deep: #2B422E;
+  --sage-olive: #75965C;
+  --bookmark-gold: #D99B38;
+  --dusty-rose: #D98A8C;
+
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--oatmeal-cream);
+  color: var(--forest-deep);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.chrome-tab {
+  position: relative;
+  transform: translateZ(0);
+  transition: background-color 150ms ease-out, color 150ms ease-out;
+}
+
+.chrome-tab::before,
+.chrome-tab::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 150ms ease-out;
+}
+
+.chrome-tab::before {
+  left: -12px;
+  background: radial-gradient(circle at 0 0, transparent 12px, #eae3d5 12.5px);
+}
+
+.chrome-tab::after {
+  right: -12px;
+  background: radial-gradient(circle at 100% 0, transparent 12px, #eae3d5 12.5px);
+}
+
+.chrome-tab-active {
+  z-index: 10;
+  background-color: #eae3d5;
+  color: #1f2b21;
+}
+
+.chrome-tab-active::before,
+.chrome-tab-active::after {
+  opacity: 1;
+}
+
+.dual-range-input {
+  -webkit-appearance: none;
+  appearance: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: transparent;
+  pointer-events: none;
+}
+
+.dual-range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: auto;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background-color: #f7f5ee;
+  border: 2.5px solid #263a26;
+  box-shadow: 0 1px 3px rgba(38, 58, 38, 0.25);
+  cursor: grab;
+  transition: transform 150ms ease-out, background-color 150ms ease-out;
+}
+
+.dual-range-input::-webkit-slider-thumb:hover {
+  background-color: #e7e2d6;
+  transform: scale(1.1);
+}
+
+.dual-range-input::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  background-color: #748e54;
+}
+
+.dual-range-input::-moz-range-thumb {
+  pointer-events: auto;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background-color: #f7f5ee;
+  border: 2.5px solid #263a26;
+  box-shadow: 0 1px 3px rgba(38, 58, 38, 0.25);
+  cursor: grab;
+  transition: transform 150ms ease-out, background-color 150ms ease-out;
+}
+
+.dual-range-input::-moz-range-thumb:hover {
+  background-color: #e7e2d6;
+  transform: scale(1.1);
+}
