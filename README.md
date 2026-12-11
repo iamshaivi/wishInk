@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # wishInk — Matcha Meadow & Warm Cream Media Wishlist
 
 **wishInk** is a full-stack media wishlist web application with a **Java 17+** REST backend (`com.wishink.server`) and a **Next.js + React + Tailwind CSS** frontend styled in a **Matcha Meadow & Warm Cream Shelf** palette.
@@ -57,3 +58,6 @@ npm run dev
 ```
 
 Open **http://localhost:3000** in your browser.
+=======
+# wishInk
+>>>>>>> 6f7755966312e6b9eda5948f394c44a9ec965472
